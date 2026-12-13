@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="The Growth Step is a Pune studio for local businesses: Google Business Profile, websites, social media, WhatsApp automation and AI apps.">
+<meta property="og:title" content="The Growth Step">
+<meta property="og:description" content="Websites, marketing and automation for local businesses. Based in Pune.">
+<meta property="og:url" content="https://thegrowthstep.com/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://thegrowthstep.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='20' width='8' height='10' rx='2' fill='%236fbcd4'/%3E%3Crect x='12' y='13' width='8' height='17' rx='2' fill='%231b6f8c'/%3E%3Crect x='22' y='5' width='8' height='25' rx='2' fill='%2306222e'/%3E%3Ccircle cx='26' cy='3' r='3' fill='%23ff2e7e'/%3E%3C/svg%3E">
+<title>The Growth Step</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a business's own site: confident, calm, local
+   IDEA a staircase: each service is one step up for a local business
+   PICTURE five rising steps (Google, Website, Social, WhatsApp, AI) with a flag on top
+   COLOUR ice ground, ink, hot pink accent, ink bands for contrast
+   TYPE Space Grotesk 500 display + Inter text
+   LAYOUT laptop: title left, staircase right filling the column; phone: title, stairs, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f5fa);--soft:light-dark(#3d5c68,#9fc3cf);--card:light-dark(#ffffff,#0c3242);--line:light-dark(#b9dbe6,#1d4a5c);--pink:#ff2e7e;--pinkInk:light-dark(#d01060,#ff6aa2);--deep:#06222e;--ice:#dff1f7;--step1:light-dark(#9fd3e3,#174b5e);--step2:light-dark(#6fbcd4,#1f6178);--step3:light-dark(#3f9fbd,#2a7c97);--step4:light-dark(#1b6f8c,#3a9bba);--step5:#06222e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:500;letter-spacing:-.02em;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.2vw,46px);max-width:16ch}
+h3{font-size:20px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.dark{background:var(--deep);color:var(--ice);--soft:#9fc3cf;--card:#0c3242;--line:#1d4a5c}
+.lede{color:var(--soft);font-size:17px;max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;background:none;font:inherit;font-weight:600;cursor:pointer;color:inherit}
+.btn.p{background:var(--pink);border-color:var(--pink);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.chip:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+/* announce + nav */
+.ann{background:var(--deep);color:var(--ice);text-align:center;font-size:14px;padding:9px 16px}
+.ann a{color:#ff8fb8;font-weight:600}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-block:12px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:600 19px "Space Grotesk",sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.logo svg{width:30px;height:30px}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--soft)}
+.links a:hover{color:var(--ink)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.links{display:none}.nav .btn{margin-left:auto}}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,60px);align-items:end}
+.hero h1{font-size:clamp(40px,5.6vw,68px);max-width:12ch}
+.hero .lede{margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.live{display:flex;align-items:center;gap:10px;margin-top:26px;font-size:14px;color:var(--soft)}
+.dot{width:9px;height:9px;border-radius:50%;background:#1fbf75;box-shadow:0 0 0 4px color-mix(in srgb,#1fbf75 25%,transparent)}
+.stairs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:6px;height:clamp(300px,40vw,460px);position:relative}
+.st{border-radius:10px 10px 0 0;padding:12px 10px;display:flex;flex-direction:column;justify-content:flex-start;gap:4px;color:var(--ink);position:relative;transform-origin:bottom;animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.st b{font:600 15px/1.15 "Space Grotesk",sans-serif}
+.st span{font-size:13px;opacity:.85;line-height:1.3}
+.st:nth-child(4),.st:nth-child(5){color:#e6f5fa}
+.st:nth-child(1){height:30%;background:var(--step1)}.st:nth-child(2){height:46%;background:var(--step2);animation-delay:.08s}.st:nth-child(3){height:62%;background:var(--step3);animation-delay:.16s}.st:nth-child(4){height:78%;background:var(--step4);animation-delay:.24s}.st:nth-child(5){height:94%;background:var(--step5);animation-delay:.32s;outline:1px solid var(--line)}
+.flag{position:absolute;right:calc(10% - 14px);top:-4%;width:40px;height:56px}
+@keyframes rise{from{transform:scaleY(.15);opacity:0}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){.st{animation:none}html{scroll-behavior:auto}}
+.ground{height:10px;background:var(--ink);border-radius:2px;margin-top:-1px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.stairs{height:280px}.st{padding:10px 6px}.st span{display:none}.st b{font-size:13px}}
+.marquee{border-block:1px solid var(--line);padding-block:14px;overflow:hidden;white-space:nowrap;font:500 17px "Space Grotesk",sans-serif;color:var(--soft)}
+.marquee div{display:inline-block;animation:slide 40s linear infinite}
+.marquee i{font-style:normal;color:var(--pink);margin-inline:18px}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee div{animation:none}}
+/* about/process */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:start}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.facts div{border-top:2px solid var(--ink);padding-top:10px}
+.facts b{display:block;font:500 clamp(26px,3vw,36px)/1 "Space Grotesk",sans-serif}
+.facts span{font-size:14px;color:var(--soft)}
+.steps{display:grid;gap:0}
+.steps li{list-style:none;display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-block:18px;border-bottom:1px solid var(--line)}
+.steps ol{margin:0;padding:0}
+.steps .n{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:600 17px "Space Grotesk",sans-serif}
+.steps p{color:var(--soft);margin-top:4px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.svc ul{margin:4px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+.svc .ic{width:40px;height:40px}
+@media(max-width:960px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+/* work */
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+.work a{display:flex;flex-direction:column;text-decoration:none;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.work .pic{height:170px;position:relative}
+.work .pic svg{position:absolute;inset:0;width:100%;height:100%}
+.work .txt{padding:16px 18px 20px}
+.work small{color:var(--soft);font-size:13px}
+.work p{color:var(--soft);font-size:15px;margin-top:6px}
+@media(max-width:900px){.work{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.work{grid-template-columns:1fr}}
+/* industries */
+.ind{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.ind span{border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;font:500 17px "Space Grotesk",sans-serif}
+/* planner */
+.plan{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:32px;align-items:start}
+.q{padding-block:14px;border-top:1px solid var(--line)}
+.q h3{font-size:17px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
+.out{background:var(--ice);color:var(--deep);border-radius:18px;padding:22px;position:sticky;top:90px}
+.out h3{font-size:22px}
+.opt{border-top:1px solid #b9dbe6;padding-block:14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}
+.opt b{font:600 17px "Space Grotesk",sans-serif}
+.opt em{font-style:normal;font-weight:600;color:#d01060;white-space:nowrap}
+.opt p{grid-column:1/-1;font-size:15px;color:#3d5c68}
+.out .btn{margin-top:8px;width:100%;justify-content:center}
+@media(max-width:860px){.plan{grid-template-columns:1fr}.out{position:static}}
+/* contact */
+.ways{display:grid;gap:0;margin-top:24px}
+.ways div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;padding-block:14px;border-top:1px solid var(--line)}
+.ways span{color:var(--soft);font-size:14px}
+.ways b{font-weight:600;overflow-wrap:anywhere}
+.ways small{display:block;color:var(--soft);font-size:14px;font-weight:400}
+form{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,30px);display:grid;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+.hint{font-weight:400;color:var(--soft);font-size:13px}
+.done{background:color-mix(in srgb,#1fbf75 14%,var(--card));border:1px solid #1fbf75;border-radius:12px;padding:14px;font-size:15px}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+.time{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px;counter-reset:t}
+.time div{border-top:3px solid var(--pink);padding-top:14px}
+.time small{color:#ff8fb8;font-weight:600;font-size:14px}
+.time p{color:var(--soft);font-size:15px;margin-top:6px}
+@media(max-width:860px){.time{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.time{grid-template-columns:1fr}}
+/* faq */
+details{border-top:1px solid var(--line);padding-block:4px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding-block:16px;font:500 19px/1.3 "Space Grotesk",sans-serif}
+summary::after{content:"+";color:var(--pinkInk);font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--soft);padding-bottom:18px;max-width:68ch}
+/* footer */
+.big{font-size:clamp(36px,5vw,60px);max-width:14ch}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
+footer h4{font:600 15px Inter,sans-serif;margin:0 0 10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+footer ul a{text-decoration:none;color:var(--soft)}
+footer .fine{margin-top:36px;font-size:13px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="ann">New: local shop ordering apps — QR menus, WhatsApp orders, home delivery. <a href="#planner">Plan yours →</a></div>
+
+<header><nav class="nav">
+  <a class="logo" href="#top" aria-label="The Growth Step home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="20" width="8" height="10" rx="2" fill="#6fbcd4"/><rect x="12" y="13" width="8" height="17" rx="2" fill="#1b6f8c"/><rect x="22" y="5" width="8" height="25" rx="2" fill="currentColor"/><circle cx="26" cy="3" r="3" fill="#ff2e7e"/></svg>The Growth Step</a>
+  <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#planner">Planner</a><a href="#contact">Contact</a></div>
+  <a class="btn p" href="#contact">Start a project</a>
+</nav></header>
+
+<main id="top">
+<section class="band"><div class="wrap hero">
+  <div>
+    <h1>Every step your business needs to grow online.</h1>
+    <p class="lede">A Pune studio for local businesses. We set up your Google profile, build your website, run your social media and automate WhatsApp, so customers find you, trust you and order from you.</p>
+    <div class="cta"><a class="btn p" href="#planner">Plan my project</a><a class="btn" href="https://wa.me/919209182909?text=Hi%20The%20Growth%20Step%2C%20I%27d%20like%20to%20talk%20about%20my%20business." >WhatsApp us</a></div>
+    <div class="live"><span class="dot"></span>Replying on WhatsApp, Mon–Sat 10am–7pm</div>
+  </div>
+  <div>
+    <div class="stairs" aria-label="Five steps: Google profile, website, social media, WhatsApp automation, AI and apps">
+      <div class="st"><b>Google profile</b><span>Get found on Maps</span></div>
+      <div class="st"><b>Website</b><span>Look trustworthy</span></div>
+      <div class="st"><b>Social media</b><span>Stay in front of people</span></div>
+      <div class="st"><b>WhatsApp</b><span>Answer and take orders</span></div>
+      <div class="st"><b>AI & apps</b><span>Run on autopilot</span></div>
+      <svg class="flag" viewBox="0 0 40 56" aria-hidden="true"><rect x="4" y="2" width="3" height="54" fill="var(--ink)"/><path d="M7 3h28l-7 9 7 9H7z" fill="#ff2e7e"/></svg>
+    </div>
+    <div class="ground"></div>
+  </div>
+</div></section>
+
+<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="band" id="about"><div class="wrap two">
+  <div>
+    <h2>A small team that does the work itself.</h2>
+    <p class="lede" style="margin-top:18px">We started The Growth Step to give shops, clinics, hotels and NGOs the same digital setup big brands have, without hiring an in-house team. You talk directly to the people who build your project.</p>
+    <div class="facts"><div><b>2</b><span>founders, both hands-on</span></div><div><b>20+</b><span>services under one roof</span></div><div><b>3</b><span>languages: English, मराठी, हिंदी</span></div></div>
+  </div>
+  <div class="steps"><ol>
+    <li><span class="n">1</span><div><h3>Understand</h3><p>We visit or call, learn how your business gets customers today, and find what is missing.</p></div></li>
+    <li><span class="n">2</span><div><h3>Set up</h3><p>Google profile, website, social pages and WhatsApp, built and connected so they work together.</p></div></li>
+    <li><span class="n">3</span><div><h3>Grow</h3><p>Monthly posts, reviews, SEO and offers that keep new customers coming in.</p></div></li>
+    <li><span class="n">4</span><div><h3>Automate</h3><p>Ordering apps, chatbots and AI agents that save your staff hours every week.</p></div></li>
+  </ol></div>
+</div></section>
+
+<section class="band dark" id="services"><div class="wrap">
+  <div class="head"><h2>Everything online, under one roof.</h2><a class="btn" href="#contact">Get a free quote</a></div>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><h2>Recent work.</h2><p class="lede">A few of the businesses we have built for.</p></div>
+  <div class="work" id="workList"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Who we work with.</h2>
+  <div class="ind" id="ind"></div>
+</div></section>
+
+<section class="band dark" id="planner"><div class="wrap">
+  <div class="head"><h2>Five questions to a real plan.</h2><p class="lede">No sign-up. Tap your answers and see three ways to do it, each with a timeline.</p></div>
+  <div class="plan">
+    <div id="qs"></div>
+    <aside class="out" aria-live="polite" id="out"></aside>
+  </div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap two">
+  <div>
+    <h2>Tell us what you're building.</h2>
+    <p class="lede" style="margin-top:18px">Every message is read by the person who will do the work, and gets a real reply within one working day.</p>
+    <div class="ways">
+      <div><span>Call / WhatsApp</span><b>+91 92091 82909<small>Mon–Sat, 10am–7pm IST</small></b></div>
+      <div><span>Email</span><b>contact@thegrowthstep.com<small>Best for briefs and documents</small></b></div>
+      <div><span>Studio</span><b>Nanded City, Pune<small>Working with businesses across Maharashtra and beyond</small></b></div>
+    </div>
+  </div>
+  <form id="brief" novalidate>
+    <div class="row">
+      <label for="fName">Your name<input id="fName" required autocomplete="name"></label>
+      <label for="fPhone">Phone / WhatsApp<input id="fPhone" inputmode="tel" autocomplete="tel"></label>
+    </div>
+    <label for="fBiz">Business name<input id="fBiz" placeholder="e.g. Shree Garments, Kothrud"></label>
+    <div class="row">
+      <label for="fNeed">What do you need?<select id="fNeed" required><option value="">Choose the closest…</option><option>Google Business Profile</option><option>A new website</option><option>Online store</option><option>Social media management</option><option>WhatsApp automation</option><option>Ordering app (QR / delivery)</option><option>AI agent or chatbot</option><option>Not sure yet</option></select></label>
+      <label for="fBudget">Budget (optional)<select id="fBudget"><option value="">Choose a range…</option><option>Up to ₹10k</option><option>₹10k – ₹25k</option><option>₹25k – ₹50k</option><option>₹50k+</option><option>Not sure yet</option></select></label>
+    </div>
+    <label for="fMsg">The brief <span class="hint">What does your business do, and what would success look like?</span><textarea id="fMsg"></textarea></label>
+    <button class="btn p" type="submit" style="justify-self:start">Send the brief</button>
+    <div id="formOut" hidden></div>
+  </form>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <h2>What happens after you send it.</h2>
+  <div class="time">
+    <div><small>Within 1 day</small><h3>A real reply</h3><p>From the person who read your brief, with first thoughts and a question or two.</p></div>
+    <div><small>Day 2–4</small><h3>A short call or visit</h3><p>15–20 minutes. We listen first and you leave with a clear next step either way.</p></div>
+    <div><small>Within a week</small><h3>A fixed quote</h3><p>One page with scope, timeline and price. Nothing starts until you approve it.</p></div>
+    <div><small>If we're not the fit</small><h3>We say so</h3><p>Early and honestly, and we'll point you to someone better suited.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap two">
+  <h2>Common questions.</h2>
+  <div id="faqList"></div>
+</div></section>
+</main>
+
+<footer class="band dark"><div class="wrap">
+  <h2 class="big">Ready for the next step?</h2>
+  <div class="cta"><a class="btn p" href="#contact">Start a project</a><a class="btn" href="https://wa.me/919209182909">WhatsApp +91 92091 82909</a></div>
+  <div class="cols">
+    <div><a class="logo" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="20" width="8" height="10" rx="2" fill="#6fbcd4"/><rect x="12" y="13" width="8" height="17" rx="2" fill="#1b6f8c"/><rect x="22" y="5" width="8" height="25" rx="2" fill="#e6f5fa"/><circle cx="26" cy="3" r="3" fill="#ff2e7e"/></svg>The Growth Step</a><p style="color:#9fc3cf;margin-top:12px;font-size:15px;max-width:34ch">Websites, marketing and automation for local businesses. Based in Pune.</p></div>
+    <div><h4>Studio</h4><ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#planner">Project planner</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="#services">Websites & stores</a></li><li><a href="#services">Marketing & social</a></li><li><a href="#services">WhatsApp & AI</a></li><li><a href="#services">Local SEO</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="#top">Privacy policy</a></li><li><a href="#top">Terms</a></li><li><a href="#top">Refunds</a></li></ul></div>
+  </div>
+  <div class="fine"><span>© 2026 The Growth Step · Udyam registered MSME</span><a href="#top">Back to top ↑</a></div>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const mq=["Shops","Clinics","Hospitals","Hotels & cafés","Real estate","NGOs","Law firms","Wholesalers","Supermarkets","Bakeries"];
+$("mq").innerHTML=[...mq,...mq].map(t=>`${t}<i>●</i>`).join("");
+const ico={
+ web:'<rect x="4" y="7" width="32" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M4 13h32" stroke="currentColor" stroke-width="2.5"/><circle cx="9" cy="10" r="1.3" fill="#ff2e7e"/>',
+ map:'<path d="M20 36s11-10 11-19a11 11 0 0 0-22 0c0 9 11 19 11 19z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="20" cy="17" r="4" fill="#ff2e7e"/>',
+ social:'<rect x="6" y="6" width="28" height="28" rx="8" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="20" cy="20" r="6" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="28" cy="12" r="1.8" fill="#ff2e7e"/>',
+ chat:'<path d="M8 30l2-6a12 12 0 1 1 5 4z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M15 18h11M15 23h7" stroke="#ff2e7e" stroke-width="2.5" stroke-linecap="round"/>',
+ cart:'<path d="M4 7h5l4 18h18l3-12H11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><circle cx="15" cy="31" r="2.5" fill="#ff2e7e"/><circle cx="28" cy="31" r="2.5" fill="#ff2e7e"/>',
+ ai:'<rect x="9" y="9" width="22" height="22" rx="5" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 4v5M25 4v5M15 31v5M25 31v5M4 15h5M4 25h5M31 15h5M31 25h5" stroke="currentColor" stroke-width="2.5"/><circle cx="20" cy="20" r="4" fill="#ff2e7e"/>'};
+const svc=[
+ ["map","Local presence","Be the first result when people nearby search.",["Google Business Profile setup","Review collection with NFC tap cards","Local SEO and Maps ranking"]],
+ ["web","Websites","Fast, mobile-first sites in English, Marathi and Hindi.",["Business and portfolio sites","Clinic, hotel and law-firm sites","Hosting, domain and upkeep"]],
+ ["cart","Online stores & apps","Sell and take orders without marketplace fees.",["E-commerce stores","QR scan-and-order menus","Grocery delivery and order desks"]],
+ ["social","Social media","Regular, good-looking posts that bring enquiries.",["Instagram and Facebook management","Photo and reel shoots","Monthly content calendar"]],
+ ["chat","WhatsApp automation","Reply instantly and take orders on the app customers already use.",["WhatsApp Business API setup","Auto-replies, catalogues, broadcasts","Order and booking flows"]],
+ ["ai","AI & custom software","Agents and tools built around how you work.",["AI chatbots and agents","CRMs and admin panels","Custom web and mobile apps"]]];
+$("svc").innerHTML=svc.map(([i,t,d,l])=>`<article><svg class="ic" viewBox="0 0 40 40" aria-hidden="true">${ico[i]}</svg><h3>${t}</h3><p style="color:var(--soft)">${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></article>`).join("");
+const work=[
+ ["Law firm","Lexauraa Law Firm","Trilingual website with chatbot, video consultations and a client admin panel.","#06222e","#ff2e7e"],
+ ["Restaurant","Amul Pure Veg","QR scan-and-order menu so guests order from their table.","#1b6f8c","#dff1f7"],
+ ["Retail","Prasad Shoes","Order app that turns WhatsApp orders into ready-to-print parcel labels.","#ff2e7e","#06222e"],
+ ["NGO","Aadhar Anathalaya","Website redesign for a Pune children's home.","#6fbcd4","#06222e"],
+ ["Hospital","Lifetree Hospital","Digital setup for appointments, enquiries and patient information.","#3f9fbd","#ffffff"],
+ ["Auto parts","K.S. Automobiles","Google Business Profile so nearby riders find the shop on Maps.","#9fd3e3","#06222e"]];
+const art=(a,b,k)=>{let s=k*977+13,r=()=>(s=s*16807%2147483647)/2147483647,o="";for(let i=0;i<7;i++){const h=30+r()*110;o+=`<rect x="${i*60+8}" y="${170-h}" width="48" height="${h}" rx="6" fill="${b}" opacity="${.25+i*.1}"/>`}return`<svg viewBox="0 0 420 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="420" height="170" fill="${a}"/>${o}</svg>`};
+$("workList").innerHTML=work.map(([c,n,d,a,b],k)=>`<a href="#contact"><div class="pic">${art(a,b,k+1)}</div><div class="txt"><small>${c}</small><h3>${n}</h3><p>${d}</p></div></a>`).join("");
+$("ind").innerHTML=["Clothing & retail","Hospitals & clinics","Hotels & restaurants","Real estate","NGOs & trusts","Lawyers","Wholesalers","Supermarkets","Bakeries & home businesses"].map(t=>`<span>${t}</span>`).join("");
+const Q=[
+ ["what","What are we building?",["Google profile","Website","Online store","Social media","WhatsApp automation","Ordering app"]],
+ ["who","Your business",["Just me","Small team","Multiple branches"]],
+ ["must","Must-haves (tick any)",["Bookings","Online payments","Marathi / Hindi","AI replies","Admin panel"],1],
+ ["when","How soon?",["No rush","Next month","ASAP"]],
+ ["budget","What feels comfortable?",["Up to ₹10k","₹10–25k","₹25–50k","₹50k+"]]];
+const st={what:"Website",who:"Small team",must:["Marathi / Hindi"],when:"Next month",budget:"₹10–25k"};
+$("qs").innerHTML=Q.map(([k,t,o,m])=>`<div class="q"><h3>${t}</h3><div class="chips" data-k="${k}" data-m="${m?1:0}">${o.map(x=>`<button type="button" class="chip" aria-pressed="false" data-v="${esc(x)}">${esc(x)}</button>`).join("")}</div></div>`).join("");
+const weeks={"Google profile":[1,1,2],"Website":[2,3,5],"Online store":[3,5,7],"Social media":[1,2,3],"WhatsApp automation":[1,3,5],"Ordering app":[3,5,8]};
+const scope={"Google profile":["Profile set up and verified","+ photos, posts and review card","+ local SEO and monthly reports"],"Website":["Clean 3–5 page site","+ blog, enquiry forms, SEO setup","+ custom features and admin panel"],"Online store":["Catalogue with WhatsApp orders","+ online payments and delivery zones","+ inventory, offers and customer accounts"],"Social media":["Profiles set up with a starter post kit","+ 12 posts a month","+ shoots, reels and ad campaigns"],"WhatsApp automation":["Business API and auto-replies","+ catalogue and order flow","+ AI replies and CRM sync"],"Ordering app":["QR menu or order page","+ order tracking and admin panel","+ delivery, payments and reports"]};
+function render(){
+ document.querySelectorAll(".chips").forEach(g=>{const k=g.dataset.k;g.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",String(Array.isArray(st[k])?st[k].includes(b.dataset.v):st[k]===b.dataset.v)))});
+ const w=weeks[st.what],extra=st.must.length>2?1:0,rush=st.when==="ASAP";
+ const names=["Essential","Growth","Complete"];
+ const rows=names.map((n,i)=>{const wk=Math.max(1,w[i]+extra-(rush&&i<2?0:0));return`<div class="opt"><b>${n}</b><em>${wk} week${wk>1?"s":""}</em><p>${esc(scope[st.what][i])}${i===2&&st.must.length?" · includes "+esc(st.must.join(", ")):""}</p></div>`}).join("");
+ const fit=st.budget==="Up to ₹10k"?"Essential":st.budget==="₹10–25k"?"Growth":"Complete";
+ $("out").innerHTML=`<h3>${esc(st.what)} for a ${esc(st.who.toLowerCase())}</h3><p style="color:#3d5c68;margin:6px 0 10px;font-size:15px">Your budget points to <b style="color:#d01060">${fit}</b>. ${rush?"We'll prioritise a quick first version.":"We'll confirm a fixed quote after a short call."}</p>${rows}<a class="btn p" href="#contact" id="usePlan">Send this plan</a>`;
+ $("usePlan").addEventListener("click",()=>{$("fMsg").value=`Plan: ${st.what} (${fit}) for a ${st.who.toLowerCase()}. Needs: ${st.must.join(", ")||"none"}. Timing: ${st.when}.`;$("fBudget").value=st.budget==="₹10–25k"?"₹10k – ₹25k":st.budget==="₹25–50k"?"₹25k – ₹50k":st.budget;});
+}
+$("qs").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const g=b.parentElement,k=g.dataset.k,v=b.dataset.v;if(g.dataset.m==="1"){st[k]=st[k].includes(v)?st[k].filter(x=>x!==v):[...st[k],v]}else st[k]=v;render()});
+render();
+const faq=[
+ ["How fast can we start?","Most projects start within one to two weeks of the first conversation. A Google profile can be done in a single visit."],
+ ["Do you work outside Pune?","Yes. Most of the work runs over calls, WhatsApp and email, so distance is not a problem. We work with businesses across Maharashtra and beyond."],
+ ["What does a website cost?","It depends on pages, features and content. After one short conversation we give a fixed quote with nothing hidden."],
+ ["Can my website be in Marathi or Hindi?","Yes. We build sites with an English, Marathi and Hindi switch so every customer can read it."],
+ ["Who owns the website and data?","You do. The domain, content and customer data stay in your name, and we hand over access whenever you ask."],
+ ["What if I need changes after launch?","Small changes are part of the engagement. Bigger additions get their own clear quote before we build anything."]];
+$("faqList").innerHTML=faq.map(([q,a],i)=>`<details${i?"":" open"}><summary>${q}</summary><p>${a}</p></details>`).join("");
+$("brief").addEventListener("submit",e=>{e.preventDefault();const n=$("fName").value.trim(),need=$("fNeed").value,o=$("formOut");o.hidden=false;
+ if(!n||!need){o.className="";o.innerHTML=`<p style="color:var(--pinkInk);font-weight:600">Please add your name and what you need.</p>`;return}
+ const msg=`Hi The Growth Step, I'm ${n}${$("fBiz").value?" from "+$("fBiz").value:""}. I need: ${need}. Budget: ${$("fBudget").value||"not sure"}. ${$("fMsg").value}`;
+ o.className="done";o.innerHTML=`<b>Thanks, ${esc(n)}. Your brief is ready.</b><p style="margin-top:6px">Tap below to send it to us on WhatsApp, or email it to contact@thegrowthstep.com.</p><a class="btn p" style="margin-top:10px" href="https://wa.me/919209182909?text=${encodeURIComponent(msg)}">Send on WhatsApp</a>`;});
+}
+</script>
+</body>
+</html>
